@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu Bhalla | Journalism Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    /* Basic Reset and Global Styles */
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+     :root {
+        /* Define a consistent color scheme (Professional & Clean) */
+        --primary-color: #007BFF;
+        /* A clean blue for links/highlights */
+        --secondary-color: #333;
+        /* Dark text */
+        --background-light: #F4F4F9;
+        /* Light grey background for alternate sections */
+        --text-color: #1a1a1a;
+        --font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+    
+    body {
+        font-family: var(--font-family);
+        line-height: 1.6;
+        color: var(--text-color);
+        background-color: #fff;
+    }
+    
+    a {
+        color: var(--primary-color);
+        text-decoration: none;
+    }
+    
+    a:hover {
+        text-decoration: underline;
+    }
+    
+    .container {
+        width: 80%;
+        margin: auto;
+        overflow: hidden;
+    }
+    /* Header and Navigation Styling */
+    
+    header {
+        background: #fff;
+        color: var(--text-color);
+        padding: 1rem 0;
+        border-bottom: 2px solid var(--primary-color);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    
+    header h1 {
+        float: left;
+        margin: 0;
+        color: var(--primary-color);
+    }
+    
+    header nav ul {
+        float: right;
+        list-style: none;
+    }
+    
+    header nav ul li {
+        display: inline;
+        margin-left: 20px;
+    }
+    
+    header nav ul li a {
+        color: var(--secondary-color);
+        font-weight: bold;
+        padding: 5px;
+    }
+    /* Section Styling */
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .bg-light {
+        background: var(--background-light);
+    }
+    
+    .section h2 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        text-align: center;
+        color: var(--secondary-color);
+        border-bottom: 3px solid var(--primary-color);
+        display: inline-block;
+        padding-bottom: 5px;
+        width: auto;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        /* To center the inline-block h2 */
+    }
+    /* Home Section (Hero) */
+    
+    .hero {
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: url('[Placeholder background image or color]');
+        /* Add image later */
+    }
+    
+    .hero h2 {
+        font-size: 3em;
+        color: var(--secondary-color);
+        margin-top: 10px;
+        margin-bottom: 10px;
+        border-bottom: none;
+        /* Remove border for hero title */
+    }
+    /* Project Card Styling */
+    
+    .project-card {
+        border: 1px solid #ddd;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        transition: transform 0.3s;
+    }
+    
+    .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    .skills-used {
+        font-size: 0.9em;
+        color: var(--primary-color);
+        font-style: italic;
+    }
+    /* Footer Styling */
+    
+    footer {
+        background: var(--secondary-color);
+        color: #fff;
+        text-align: center;
+        padding: 10px 0;
+    }
+</style>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>Himanshu Bhalla</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <p>[Image of Himanshu Bhalla]</p>
+            <h2>Aspiring Journalist | Storyteller | Creative Communicator</h2>
+            <p>Welcome to my professional portfolio. I am a passionate B.A. Journalism student dedicated to effective communication and visual storytelling.</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am **Himanshu Bhalla**, currently pursuing my B.A. in Journalism at the **Trinity Institute of Professional Studies**, a prestigious college under GGSIPU.</p>
+            <p>I believe in the power of well-crafted narratives and clear communication to inform and engage audiences. I am driven, highly adaptable, and committed to continuous learning in the dynamic field of media.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2>Education & Skills</h2>
+
+            <div class="content-group">
+                <h3>Education</h3>
+                <p>**B.A. Journalism**</p>
+                <p>Trinity Institute of Professional Studies (GGSIPU)</p>
+                <p>Currently enrolled and focused on developing core journalistic and media production skills.</p>
+            </div>
+
+            <div class="content-group">
+                <h3>Skills</h3>
+                <ul>
+                    <li>**Good Personality:** Able to connect with people easily and maintain a professional demeanor.</li>
+                    <li>**Communication:** Strong verbal and written skills for reporting and scriptwriting.</li>
+                    <li>**Cameraman/Videography:** Proficient in operating camera equipment and understanding shot composition.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2>Projects / Portfolio</h2>
+
+            <article class="project-card">
+                <h3><a href="#" target="_blank">Documentary Short: The Campus Beat</a></h3>
+                <p>A 5-minute short film covering a recent event or issue within the college campus. Involved interviewing students/faculty and editing.</p>
+                <p class="skills-used">Skills Showcased: Communication, Cameraman, Editing</p>
+            </article>
+
+            <article class="project-card">
+                <h3><a href="#" target="_blank">News Feature Article: Local Sustainability</a></h3>
+                <p>A well-researched, original article on a local initiative promoting environmental sustainability.</p>
+                <p class="skills-used">Skills Showcased: Communication, Research, Writing</p>
+            </article>
+
+            <article class="project-card">
+                <h3><a href="#" target="_blank">Video Reel/Montage</a></h3>
+                <p>A compilation of B-roll footage and camera work from various assignments, demonstrating technical proficiency.</p>
+                <p class="skills-used">Skills Showcased: Cameraman, Visual Storytelling</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2>Contact Information</h2>
+            <p>Ready to collaborate? Reach out to me via email or connect on social media.</p>
+
+            <p><strong>Email:</strong> himashubhalla@example.com</p>
+            <p><strong>Location:</strong> Delhi, India</p>
+
+            <div class="social-links">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a> |
+                <a href="https://github.com/yourprofile" target="_blank">GitHub</a> |
+                <a href="#" target="_blank">YouTube (or other relevant profile)</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Himanshu Bhalla. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
